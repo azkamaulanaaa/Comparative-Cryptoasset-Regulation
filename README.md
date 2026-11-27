@@ -4,7 +4,7 @@ Twenty-three documented observations across twelve jurisdictions describe select
 
 ## Working paper
 
-[Read the working paper (Word)](Working%20Paper.docx).
+[Read the working paper](Working%20Paper.pdf).
 
 ## Research materials
 
