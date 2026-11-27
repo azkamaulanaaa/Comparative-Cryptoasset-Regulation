@@ -1,0 +1,24 @@
+jurisdiction,dimension,authority,instrument or locator,evidence paraphrase,source id
+Indonesia,Institutional mandate,OJK,"Law 4/2023; Government Regulation 49/2024; handover January 10, 2025",Supervisory responsibility for digital financial assets transferred to OJK.,IDREG
+Indonesia,Market entry,OJK,POJK 27/2024 as amended by POJK 23/2025,OJK describes licensing under amended digital asset trading framework.,IDREG
+Singapore,Market entry,MAS,Payment Services Act 2019 and related regimes,Token services to Singapore customers are regulated depending on service type.,SGREG
+Singapore,AML CFT,MAS,Notice PSN02,AML and counter-terrorism financing requirements for digital payment token services.,SGAML
+Malaysia,Legal definitions,SC,Prescription of Securities Order 2019,Specified digital currency and tokens are subject to securities framework.,MYREG
+Malaysia,Market entry,SC,Recognized Markets framework,Digital asset exchange operators are recognized market operators.,MYREG
+Thailand,Market entry,SEC,Digital asset business framework,Licensing application route for digital asset businesses documented.,THREG
+Japan,Market entry,FSA,Register of financial institutions,Registered cryptoasset exchange service providers listed.,JPREG
+Japan,AML CFT,FSA,Travel rule; July 2026 amendment announcement,Originator and beneficiary notification obligations for covered transfers.,JPAML
+Hong Kong,Market entry,SFC,VATP licensing handbook,Licensing framework for virtual asset trading platform operators documented.,HKSFC
+Hong Kong,Stablecoin requirements,HKMA,"Stablecoins Ordinance Cap. 656, section 21 register",Register lists licensed issuers of specified stablecoins.,HKREG
+European Union,Market entry,National competent authorities,MiCA Article 59,"Authorization requirement for covered cryptoasset service provision, subject to statutory exceptions.",MICA
+United Kingdom,AML CFT,FCA,Money Laundering Regulations,FCA registration and supervision under AML regime; not a general authorization.,UKREG
+United Kingdom,Consumer protection,FCA,FG23/3 and PS23/6,Financial promotion rules and guidance for qualifying cryptoassets.,UKPROM
+United Arab Emirates,Market entry,"VARA (Dubai only, excluding DIFC)",VARA VASP licensing,Dubai activity scope requires licensing before operations; not a UAE-wide finding.,DUBAI
+Australia,Market entry,ASIC,Digital asset financial product guidance,Financial services or market licensing applies conditionally to regulated products and activities.,AUREG
+Brazil,Institutional mandate,BCB,Resolution BCB 520/2025,BCB regulates virtual asset service provider operations under the resolution.,BRREG
+Brazil,Custody and safeguarding,BCB,Resolution BCB 520/2025,Resolution defines custody activity including control of instruments affecting asset rights.,BRREG
+Switzerland,Custody and safeguarding,FINMA,January 2026 custody guidance,Guidance discusses provider oversight and protection in bankruptcy; not comprehensive statutory coding.,CHREG
+European Union,Prudential requirements,National competent authorities,"MiCA Article 67; consolidated text January 9, 2024",Covered service providers must maintain prescribed prudential safeguards.,MICA CONS
+European Union,Operational resilience,National competent authorities,"MiCA Article 68; consolidated text January 9, 2024",Business continuity arrangements include ICT recovery and response planning.,MICA CONS
+European Union,Custody and safeguarding,National competent authorities,"MiCA Article 75; consolidated text January 9, 2024",Custody providers must separate client holdings from proprietary holdings.,MICA CONS
+European Union,Consumer protection,National competent authorities,"MiCA Article 71; consolidated text January 9, 2024",Service providers must inform clients about complaint procedures.,MICA CONS
